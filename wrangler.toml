@@ -1,0 +1,11 @@
+name = "boryal-backend"
+main = "worker.js"
+compatibility_date = "2026-12-05"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "boryal-db"
+database_id = "c4d8b764-0b0d-4445-81c4-83da4419e96d"
+
+[vars]
+GITHUB_RELEASES_REPO = "ArcaneUI/boryal-releases"
